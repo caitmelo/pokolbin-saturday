@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday in Pokolbin | Sat 12 December</title>
+<meta name="description" content="A Saturday day out in Pokolbin, Hunter Valley, on 12 December: lunch, bubbles, tastings, Wine Beats, dinner at Harrigan's and the Christmas Lights Spectacular.">
+<meta property="og:title" content="Saturday in Pokolbin | Sat 12 December">
+<meta property="og:description" content="Lunch, bubbles, tastings, Wine Beats, dinner at Harrigan's and the Christmas Lights Spectacular.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6a61; --paper:#faf7f1; --card:#ffffff; --line:#e7e0d3;
+    --green:#1f4a36; --green-2:#2f6b4f; --gold:#b98a3c; --gold-soft:#f3e8d2; --wine:#7a2e3a;
+    --shadow:0 10px 30px rgba(31,42,36,.10);
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--green)}
+  .wrap{width:min(1080px,calc(100% - 36px));margin-inline:auto}
+
+  /* Hero */
+  .hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0b1220}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,26,.25) 0%,rgba(8,14,26,.15) 40%,rgba(8,14,26,.85) 100%)}
+  .hero .inner{position:relative;z-index:2;padding:0 0 64px;width:min(1080px,calc(100% - 36px));margin-inline:auto}
+  .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;padding:8px 14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3.2rem,11vw,6.6rem);line-height:.95;margin:18px 0 10px;letter-spacing:-.01em}
+  .hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,3.6vw,2rem);margin:0 0 22px;opacity:.95}
+  .hero .leave{display:inline-flex;gap:10px;align-items:center;font-size:.98rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:10px 16px;border-radius:12px;backdrop-filter:blur(6px)}
+  .hero .leave b{font-weight:600}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;transition:transform .15s ease,background .15s ease,color .15s ease;white-space:nowrap}
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#a67a31}
+  .btn-light{background:#fff;color:var(--green);border-color:#fff}
+  .btn-light:hover{background:var(--gold-soft)}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:var(--green-2)}
+  .btn-outline{background:transparent;color:var(--green);border-color:var(--green)}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-map{background:var(--gold-soft);color:#6b4e1c;border-color:#e6d3ad}
+  .btn-map:hover{background:#ead9b6}
+
+  /* Sections */
+  section{padding:72px 0}
+  .section-head{text-align:center;margin-bottom:44px}
+  .kicker{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(2.3rem,6vw,3.6rem);line-height:1.05;margin:8px 0 0}
+  .section-head p{color:var(--muted);margin:10px auto 0;max-width:560px}
+
+  /* Timeline */
+  .timeline{position:relative;display:grid;gap:28px}
+  .timeline::before{content:"";position:absolute;top:0;bottom:0;left:22px;width:2px;background:linear-gradient(180deg,var(--gold),#d9c49a 70%,rgba(217,196,154,0))}
+  .stop{position:relative;display:grid;grid-template-columns:46px 1fr;gap:14px}
+  .dot{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem;box-shadow:0 0 0 5px var(--paper),0 0 0 6.5px #d9c49a}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .card .media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9e2d5}
+  .card .media img{width:100%;height:100%;object-fit:cover}
+  .card .media.portrait img{object-position:center 55%}
+  .card .body{padding:22px 22px 24px}
+  .time{display:inline-block;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);background:#f8ecec;padding:5px 11px;border-radius:999px}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:2rem;line-height:1.1;margin:12px 0 6px}
+  .addr{display:flex;align-items:flex-start;gap:7px;color:var(--muted);font-size:.95rem;margin:0 0 12px}
+  .addr svg{flex:none;margin-top:4px}
+  .card p.desc{margin:0 0 14px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+  .tags li{font-size:.82rem;font-weight:500;padding:6px 11px;border-radius:999px;background:#eef4f0;color:var(--green);border:1px solid #d8e6dd}
+  .tags li.warn{background:#fbf1e3;color:#7a5316;border-color:#ecd7b3}
+  .actions{display:flex;flex-wrap:wrap;gap:9px}
+  .actions .btn{padding:11px 16px;font-size:.9rem}
+  .sub-stop{margin-top:16px;padding:14px 16px;border-left:3px solid var(--gold);background:#fbf8f1;border-radius:0 12px 12px 0;font-size:.95rem}
+  .sub-stop b{font-weight:600}
+  .sub-stop .actions{margin-top:10px}
+  .split{display:grid;gap:0}
+  .split figure{margin:0;position:relative}
+  .split figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,16,28,.62);color:#fff;font-size:.78rem;font-weight:600;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
+  .plain{background:linear-gradient(135deg,#1f4a36,#2f6b4f);color:#fff;display:flex;align-items:center;justify-content:center;min-height:150px}
+  .plain span{font-family:var(--serif);font-style:italic;font-size:2rem;opacity:.9}
+
+  @media (min-width:820px){
+    .timeline::before{left:50%;margin-left:-1px}
+    .stop{grid-template-columns:1fr 72px 1fr;gap:0}
+    .stop .dot{grid-column:2;justify-self:center}
+    .stop .card{grid-column:1}
+    .stop:nth-child(even) .card{grid-column:3}
+    .split{grid-template-columns:1fr 1fr}
+  }
+
+  /* Bookings */
+  .bookings{background:var(--green);color:#fff}
+  .bookings .kicker{color:#e7c98a}
+  .bookings .section-head p{color:rgba(255,255,255,.8)}
+  .book-grid{display:grid;gap:16px}
+  .book{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+  .book .n{font-family:var(--serif);font-size:1.2rem;color:#e7c98a}
+  .book h3{font-family:var(--serif);font-weight:600;font-size:1.75rem;margin:0;line-height:1.1}
+  .book .when{font-weight:600;color:#fff}
+  .book p{margin:0;color:rgba(255,255,255,.82);font-size:.95rem}
+  .book .actions{margin-top:auto;padding-top:10px}
+  .book .btn-light{color:var(--green)}
+  .book .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .book .btn-ghost:hover{background:#fff;color:var(--green)}
+  @media (min-width:760px){.book-grid{grid-template-columns:1fr 1fr}}
+
+  /* Costs */
+  .cost-card{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+  .cost-list{list-style:none;margin:0;padding:8px 24px}
+  .cost-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px dashed var(--line)}
+  .cost-list li:last-child{border-bottom:none}
+  .cost-list .name{font-weight:600;font-size:1.05rem}
+  .cost-list .note{display:block;color:var(--muted);font-size:.85rem;font-weight:400}
+  .cost-list .amt{font-family:var(--serif);font-weight:600;font-size:1.7rem;white-space:nowrap}
+  .cost-total{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;background:var(--gold-soft)}
+  .cost-total .lbl{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:#6b4e1c}
+  .cost-total .val{font-family:var(--serif);font-weight:600;font-size:2.6rem;color:var(--green);line-height:1}
+  .cost-foot{text-align:center;color:var(--muted);font-size:.9rem;margin:18px auto 0;max-width:560px}
+
+  /* Footer */
+  footer{background:#14211a;color:rgba(255,255,255,.75);padding:44px 0;font-size:.88rem}
+  footer .end{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:#fff;margin:0 0 18px}
+  footer h4{margin:0 0 8px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#e7c98a}
+  footer ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+  footer a{color:rgba(255,255,255,.85)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="images/hero.jpg" alt="Christmas Lights Spectacular at Hunter Valley Gardens" fetchpriority="high">
+  <div class="inner">
+    <span class="eyebrow">Pokolbin, Hunter Valley</span>
+    <h1>Saturday in Pokolbin</h1>
+    <p class="sub">Saturday 12 December</p>
+    <div class="leave"><span>Leave New Lambton around</span> <b>11:00 AM</b> <span>(about 45 to 50 minutes' drive)</span></div>
+    <div class="cta">
+      <a class="btn btn-gold" href="#timeline">See the day</a>
+      <a class="btn btn-light" href="#bookings">Bookings</a>
+    </div>
+  </div>
+</header>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">The plan</div>
+      <h2>The day, stop by stop</h2>
+      <p>One easy route through Pokolbin, from a casual lunch to the Christmas lights.</p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- 1 -->
+      <article class="stop">
+        <div class="dot">1</div>
+        <div class="card">
+          <div class="media plain"><span>Casual lunch</span></div>
+          <div class="body">
+            <span class="time">12:00 PM</span>
+            <h3>Lunch at Valley Treehouse</h3>
+            <p class="desc">Casual lunch.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="stop">
+        <div class="dot">2</div>
+        <div class="card">
+          <div class="media split">
+            <figure><img src="images/peterson.jpg" alt="Sparkling wine and food at Peterson House" loading="lazy"><figcaption>Peterson House</figcaption></figure>
+            <figure><img src="images/chocolate.jpg" alt="Inside the Hunter Valley Chocolate Company" loading="lazy"><figcaption>Hunter Valley Chocolate Company</figcaption></figure>
+          </div>
+          <div class="body">
+            <span class="time">1:30 PM</span>
+            <h3>Peterson House</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Corner of Broke Rd and Wine Country Dr</p>
+            <p class="desc">Bubbles and nibbles at the cellar door, then walk next door to the Hunter Valley Chocolate Company.</p>
+            <ul class="tags"><li>Bubbles and nibbles</li><li>Chocolate shop open until 4 PM</li></ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://petersonhouse.com.au/oyster-bar/" target="_blank" rel="noopener">Peterson House</a>
+              <a class="btn btn-outline" href="https://www.hvchocolate.com.au/pages/contact" target="_blank" rel="noopener">Chocolate Company</a>
+              <a class="btn btn-outline" href="tel:0249987881">Call 02 4998 7881</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Peterson+House+corner+of+Broke+Rd+and+Wine+Country+Dr+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="stop">
+        <div class="dot">3</div>
+        <div class="card">
+          <div class="media"><img src="images/hope-estate.jpg" alt="Hope Estate cellar door" loading="lazy"></div>
+          <div class="body">
+            <span class="time">2:40 PM</span>
+            <h3>Hope Estate</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>2213 Broke Rd</p>
+            <p class="desc">Estate tasting, $20 per person.</p>
+            <ul class="tags"><li class="warn">Booking essential</li></ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.hopeestate.com.au/pages/cellar-door" target="_blank" rel="noopener">Book the tasting</a>
+              <a class="btn btn-outline" href="tel:0249933555">Call 02 4993 3555</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Hope+Estate+2213+Broke+Rd+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="stop">
+        <div class="dot">4</div>
+        <div class="card">
+          <div class="media"><img src="images/shopping-village.jpg" alt="Hunter Valley Gardens Shopping Village" loading="lazy"></div>
+          <div class="body">
+            <span class="time">3:40 PM to 5:00 PM</span>
+            <h3>Hunter Valley Gardens Shopping Village</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>2090 Broke Rd</p>
+            <p class="desc">Free tastings. Shops include Small Mouth Vodka, Byvonne and the Christmas Shop.</p>
+            <ul class="tags"><li>Free tastings</li><li class="warn">Go to the British Lolly Shop first, it closes at 4:30 PM</li></ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.yourhuntervalley.com.au/post/shop-eat-explore-the-hunter-valley-gardens-shopping-village" target="_blank" rel="noopener">Village guide</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Hunter+Valley+Gardens+Shopping+Village+2090+Broke+Rd+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="stop">
+        <div class="dot">5</div>
+        <div class="card">
+          <div class="media portrait"><img src="images/wine-beats.jpg" alt="Glass of wine held up against a sunset" loading="lazy"></div>
+          <div class="body">
+            <span class="time">5:10 PM to 6:30 PM</span>
+            <h3>Wine Beats through Sunset Glasses</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Usher Tinkler Wines, 97 McDonalds Rd</p>
+            <p class="desc">DJ, tasting flights, and cheese and salumi platters. The event runs from 3 PM to 7 PM.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.winecountry.com.au/events/event/8366-wine-beats-through-sunset-glasses-usher-tinkler-wines" target="_blank" rel="noopener">Event page</a>
+              <a class="btn btn-outline" href="https://ushertinklerwines.com" target="_blank" rel="noopener">Book at Usher Tinkler</a>
+              <a class="btn btn-outline" href="tel:0249987069">Call 02 4998 7069</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Usher+Tinkler+Wines+97+McDonalds+Rd+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="stop">
+        <div class="dot">6</div>
+        <div class="card">
+          <div class="media plain"><span>Dinner and live music</span></div>
+          <div class="body">
+            <span class="time">6:45 PM</span>
+            <h3>Dinner at Harrigan's</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>2090 Broke Rd</p>
+            <p class="desc">Dinner with live music on Saturday nights. Park here for the rest of the night.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.harriganshuntervalley.com.au/" target="_blank" rel="noopener">Harrigan's website</a>
+              <a class="btn btn-outline" href="tel:1800800522">Call 1800 800 522</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Harrigan%27s+Hunter+Valley+2090+Broke+Rd+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="stop">
+        <div class="dot">7</div>
+        <div class="card">
+          <div class="media"><img src="images/lights.jpg" alt="Giant bauble lights at the Christmas Lights Spectacular" loading="lazy"></div>
+          <div class="body">
+            <span class="time">8:15 PM</span>
+            <h3>Christmas Lights Spectacular</h3>
+            <p class="addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hunter Valley Gardens, a walk across from Harrigan's</p>
+            <p class="desc">Open until 10:30 PM, with last entry at 9:30 PM. Tickets are $42 per adult.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.huntervalleygardens.com.au/events/christmas-lights-spectacular/" target="_blank" rel="noopener">Buy tickets</a>
+              <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Hunter+Valley+Gardens+Christmas+Lights+Spectacular+Pokolbin+NSW" target="_blank" rel="noopener">Map</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="bookings" class="bookings">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Before Saturday</div>
+      <h2>Bookings</h2>
+      <p>Four things to lock in ahead of the day.</p>
+    </div>
+    <div class="book-grid">
+      <div class="book">
+        <div class="n">01</div>
+        <h3>Hope Estate</h3>
+        <div class="when">2:40 PM estate tasting</div>
+        <p>Booking essential.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="https://www.hopeestate.com.au/pages/cellar-door" target="_blank" rel="noopener">Book tasting</a>
+          <a class="btn btn-ghost" href="tel:0249933555">Call 02 4993 3555</a>
+        </div>
+      </div>
+      <div class="book">
+        <div class="n">02</div>
+        <h3>Wine Beats at Usher Tinkler</h3>
+        <div class="when">5:10 PM to 6:30 PM</div>
+        <p>Book through Usher Tinkler Wines.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="https://ushertinklerwines.com" target="_blank" rel="noopener">Book online</a>
+          <a class="btn btn-ghost" href="tel:0249987069">Call 02 4998 7069</a>
+        </div>
+      </div>
+      <div class="book">
+        <div class="n">03</div>
+        <h3>Harrigan's</h3>
+        <div class="when">6:45 PM table</div>
+        <p>Call to book the dinner table.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="tel:1800800522">Call 1800 800 522</a>
+          <a class="btn btn-ghost" href="https://www.harriganshuntervalley.com.au/" target="_blank" rel="noopener">Website</a>
+        </div>
+      </div>
+      <div class="book">
+        <div class="n">04</div>
+        <h3>Christmas Lights Spectacular</h3>
+        <div class="when">8:15 PM</div>
+        <p>$42 per adult. Last entry 9:30 PM.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="https://www.huntervalleygardens.com.au/events/christmas-lights-spectacular/" target="_blank" rel="noopener">Buy tickets</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="costs">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Budget</div>
+      <h2>Cost per person</h2>
+    </div>
+    <div class="cost-card">
+      <ul class="cost-list">
+        <li><span class="name">Peterson House<span class="note">Estimate</span></span><span class="amt">About $30</span></li>
+        <li><span class="name">Hope Estate<span class="note">Estate tasting</span></span><span class="amt">$20</span></li>
+        <li><span class="name">Harrigan's<span class="note">Dinner, estimate</span></span><span class="amt">About $40</span></li>
+        <li><span class="name">Christmas lights<span class="note">Per adult</span></span><span class="amt">$42</span></li>
+      </ul>
+      <div class="cost-total"><span class="lbl">Total per person</span><span class="val">About $130</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="end">See you in Pokolbin.</p>
+    <h4>Photo credits</h4>
+    <ul>
+      <li>Hero and Christmas lights: <a href="https://www.huntervalleygardens.com.au/events/christmas-lights-spectacular/" target="_blank" rel="noopener">Hunter Valley Gardens</a></li>
+      <li>Peterson House: <a href="https://petersonhouse.com.au/oyster-bar/" target="_blank" rel="noopener">petersonhouse.com.au</a></li>
+      <li>Hunter Valley Chocolate Company: <a href="https://www.hvchocolate.com.au/" target="_blank" rel="noopener">hvchocolate.com.au</a></li>
+      <li>Hope Estate: <a href="https://www.hopeestate.com.au/pages/cellar-door" target="_blank" rel="noopener">hopeestate.com.au</a></li>
+      <li>Shopping Village: <a href="https://www.yourhuntervalley.com.au/post/shop-eat-explore-the-hunter-valley-gardens-shopping-village" target="_blank" rel="noopener">Your Hunter Valley</a></li>
+      <li>Wine Beats: <a href="https://www.winecountry.com.au/events/event/8366-wine-beats-through-sunset-glasses-usher-tinkler-wines" target="_blank" rel="noopener">Hunter Valley Wine Country event page</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
